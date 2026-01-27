@@ -1,5 +1,5 @@
 ETH_NODE = "https://mainnet.infura.io/v3/..."
 SUI_RPC = "https://fullnode.devnet.sui.io:443"
-ETH_IBT_ADDRESS = "0xYourContractAddress"
-SUI_IBT_PACKAGE = "0xYourSuiPackageID"
-SUI_TREASURY_CAP_ID = "0xYourSuiTreasuryCap"
+ETH_IBT_ADDRESS = "0x"
+SUI_IBT_PACKAGE = "0x"
+SUI_TREASURY_CAP_ID = "0x"

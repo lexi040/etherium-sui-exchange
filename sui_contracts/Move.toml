@@ -10,4 +10,4 @@ Sui = {git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-frame
 ibt = "0x0"
 
 [environments]
-local = "2e0eef19"
+local = { addresses = { ibt = "0x2e0eef19" } }

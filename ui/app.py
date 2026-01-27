@@ -2,7 +2,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 from wallets import generate_eth_wallet, generate_sui_wallet
 from database import get_eth_wallets, get_sui_wallets, save_eth_wallet, save_sui_wallet
-from bridge import eth_burn_and_sui_mint, sui_burn_and_eth_mint
+#from bridge import eth_burn_and_sui_mint, sui_burn_and_eth_mint
 
 st.set_page_config(page_title="ETH ⇄ SUI Bridge", layout="wide")
 

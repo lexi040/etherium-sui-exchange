@@ -3,8 +3,11 @@ name = "itb_token"
 edition = "2024.beta"
 
 [dependencies]
-Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/mainnet" }
+Sui = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "framework/localnet" }
 
 [addresses]
 itb = "0x0"
+
+[environments]
+localnet = "64331f36"
 

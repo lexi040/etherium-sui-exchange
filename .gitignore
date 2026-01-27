@@ -1,0 +1,18 @@
+# Environments
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Foundry / Ethereum
+eth-contracts/lib/
+eth-contracts/out/
+eth-contracts/cache/
+eth-contracts/broadcast/
+
+# Sui / Move
+sui_contracts/build/
+
+# Editor / OS
+.vscode/
+.DS_Store
